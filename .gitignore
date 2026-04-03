@@ -35,3 +35,5 @@ Desktop.ini
 # Crashes
 sysinfo.txt
 *.stackdump
+
+.claude/settings.local.json
