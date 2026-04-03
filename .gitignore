@@ -1,0 +1,37 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Unity cache files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Visual Studio / Rider
+.vs/
+*.csproj
+*.sln
+*.unityproj
+
+# Third-party Asset Store packages — install from Unity Asset Store, don't commit
+Assets/SimplePoly City - Low Poly Assets/
+Assets/SimplePoly City - Low Poly Assets.meta
+Assets/TutorialInfo/
+Assets/TutorialInfo.meta
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Unity asset meta files should be tracked
+# DO NOT add *.meta here
+
+# Crashes
+sysinfo.txt
+*.stackdump
